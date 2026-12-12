@@ -1,6 +1,6 @@
 # Ruang Materi — Sistem Informasi Pengelolaan Materi Pembelajaran
 UAS Bahasa Pemrograman III (Laravel · PHP · MySQL) · Tema 3
-img Gemini_Generated_Image_sl4qyesl4qyesl4q.jpeg
+<img Gemini_Generated_Image_sl4qyesl4qyesl4q.jpeg/>
 
 ## 1. Pasang (XAMPP/Laragon, PHP 8.2+, Composer)
 ```bash
