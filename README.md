@@ -65,4 +65,4 @@ Source code, tautan GitHub, tautan aplikasi online, `docs/database.sql` + `docs/
 
 ---
 
-<img src="Gemini_Generated_Image_sl4qyesl4qyesl4q.jpeg" alt="Poster Ruang Materi" width="520" />
+<img src="Gemini_Generated_Image_sl4qyesl4qyesl4q.jpeg" alt="Poster Ruang Materi" width="850" />
