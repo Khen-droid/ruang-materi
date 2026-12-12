@@ -1,8 +1,6 @@
 # Ruang Materi — Sistem Informasi Pengelolaan Materi Pembelajaran
 UAS Bahasa Pemrograman III (Laravel · PHP · MySQL) · Tema 3
 
-<img src="Gemini_Generated_Image_sl4qyesl4qyesl4q.jpeg" alt="Preview Gambar" width="500" />
-
 ## 1. Pasang (XAMPP/Laragon, PHP 8.2+, Composer)
 ```bash
 composer create-project laravel/laravel ruang-materi
@@ -50,7 +48,7 @@ Jika unggah file besar gagal, naikkan `upload_max_filesize` dan `post_max_size` 
 ```bash
 git init && git add . && git commit -m "UAS Ruang Materi"
 git branch -M main
-git remote add origin https://github.com/USERNAME/ruang-materi.git
+git remote add origin [https://github.com/USERNAME/ruang-materi.git](https://github.com/USERNAME/ruang-materi.git)
 git push -u origin main
 ```
 `.env` sudah otomatis diabaikan `.gitignore`. Sertakan `docs/database.sql` di repo.
@@ -64,3 +62,7 @@ GitHub tidak bisa menjalankan Laravel. Pakai hosting yang mendukung PHP 8.2+ dan
 
 ## 5. Pengumpulan
 Source code, tautan GitHub, tautan aplikasi online, `docs/database.sql` + `docs/STRUKTUR_DATABASE.md`, dan poster satu lembar (bukan PowerPoint).
+
+---
+
+<img src="Gemini_Generated_Image_sl4qyesl4qyesl4q.jpeg" alt="Poster Ruang Materi" width="520" />
